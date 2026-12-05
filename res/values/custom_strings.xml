@@ -493,9 +493,6 @@
     <string name="spoof_filter">Filter</string>
     <string name="spoof_no_apps">No matching apps</string>
 
-    <!-- PixelOS, いろは edition version -->
-    <string name="pixelos_version">PixelOS version</string>
-
     <!-- Brightness slider -->
     <string name="status_bar_brightness_slider_title">Brightness slider</string>
     <string name="status_bar_brightness_slider_summary">Adjust brightness from the Quick Settings</string>
