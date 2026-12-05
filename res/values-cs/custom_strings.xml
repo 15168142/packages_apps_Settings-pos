@@ -15,11 +15,4 @@
      limitations under the License.
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-
-    <!-- Brightness slider -->
-    <string name="status_bar_brightness_slider_title">Posuvník jasu</string>
-    <string name="status_bar_brightness_slider_summary">Upravte jas z rychlého nastavení</string>
-    <string name="status_bar_brightness_slider_show_never">Nikdy nezobrazovat</string>
-    <string name="status_bar_brightness_slider_show_expanded">Zobrazit po rozbalení</string>
-    <string name="status_bar_brightness_slider_show_always">Zobrazovat vždy</string>
 </resources>

@@ -6,4 +6,11 @@
 <resources>
     <!-- Starlight version -->
     <string name="starlight_version">Starlight 版本</string>
+
+    <!-- Brightness slider -->
+    <string name="status_bar_brightness_slider_title">亮度滑動條</string>
+    <string name="status_bar_brightness_slider_summary">在快速設定中調整亮度</string>
+    <string name="status_bar_brightness_slider_show_never">永不顯示</string>
+    <string name="status_bar_brightness_slider_show_expanded">當展開時顯示</string>
+    <string name="status_bar_brightness_slider_show_always">始終顯示</string>
 </resources>

@@ -6,4 +6,11 @@
 <resources>
     <!-- Starlight version -->
     <string name="starlight_version">Версія Starlight</string>
+
+    <!-- Brightness slider -->
+    <string name="status_bar_brightness_slider_title">Повзунок яскравості</string>
+    <string name="status_bar_brightness_slider_summary">Регулювання яскравості з швидких налаштувань</string>
+    <string name="status_bar_brightness_slider_show_never">Ніколи</string>
+    <string name="status_bar_brightness_slider_show_expanded">Коли розгорнуто</string>
+    <string name="status_bar_brightness_slider_show_always">Завжди</string>
 </resources>

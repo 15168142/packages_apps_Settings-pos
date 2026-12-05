@@ -6,4 +6,14 @@
 <resources>
     <!-- Starlight version -->
     <string name="starlight_version">Različica sistema Starlight</string>
+
+    <!-- Brightness slider -->
+    <string name="status_bar_brightness_slider_title">Drsnik za svetlost</string>
+    <string name="status_bar_brightness_slider_summary">Prilagajanje svetlosti iz Hitrih nastavitev</string>
+    <string name="status_bar_brightness_slider_show_never">Nikoli ne pokaži</string>
+    <string name="status_bar_brightness_slider_show_expanded">Pokaži ob razširitvi</string>
+    <string name="status_bar_brightness_slider_show_always">Vedno pokaži</string>
+    <string name="status_bar_brightness_slider_position_title">Položaj drsnika za svetlost</string>
+    <string name="status_bar_brightness_slider_position_top">Zgoraj</string>
+    <string name="status_bar_brightness_slider_position_bottom">Spodaj</string>
 </resources>

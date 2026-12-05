@@ -6,4 +6,8 @@
 <resources>
     <!-- Starlight version -->
     <string name="starlight_version">Starlight-en bertsioa</string>
+
+    <!-- Brightness slider -->
+    <string name="status_bar_brightness_slider_title">Distira tiradera</string>
+    <string name="status_bar_brightness_slider_summary">Doitu distira ezarpen azkarretatik</string>
 </resources>

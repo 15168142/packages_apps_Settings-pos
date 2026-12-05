@@ -6,4 +6,8 @@
 <resources>
     <!-- Starlight version -->
     <string name="starlight_version">Starlight ಆವೃತ್ತಿ</string>
+
+    <!-- Brightness slider -->
+    <string name="status_bar_brightness_slider_title">ಪ್ರಖರತೆ ಜಾರುಫಲಕ</string>
+    <string name="status_bar_brightness_slider_summary">ತ್ವರಿತ ಆಯ್ಕೆಗಳಿಂದ ಪ್ರಖರತೆ ಸರಿಪಡಿಸು</string>
 </resources>

@@ -6,4 +6,11 @@
 <resources>
     <!-- Starlight version -->
     <string name="starlight_version">Versión de Starlight</string>
+
+    <!-- Brightness slider -->
+    <string name="status_bar_brightness_slider_title">Deslizador del brillo</string>
+    <string name="status_bar_brightness_slider_summary">Ajusta el brillo desde los ajustes rápidos</string>
+    <string name="status_bar_brightness_slider_show_never">No mostrar nunca</string>
+    <string name="status_bar_brightness_slider_show_expanded">Mostrar al expandir</string>
+    <string name="status_bar_brightness_slider_show_always">Mostrar siempre</string>
 </resources>

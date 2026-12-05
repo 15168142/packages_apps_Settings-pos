@@ -15,8 +15,4 @@
      limitations under the License.
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-
-    <!-- Brightness slider -->
-    <string name="status_bar_brightness_slider_title">Distira tiradera</string>
-    <string name="status_bar_brightness_slider_summary">Doitu distira ezarpen azkarretatik</string>
 </resources>

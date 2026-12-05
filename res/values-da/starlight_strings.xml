@@ -6,4 +6,9 @@
 <resources>
     <!-- Starlight version -->
     <string name="starlight_version">Starlight-version</string>
+
+    <!-- Brightness slider -->
+    <string name="status_bar_brightness_slider_title">Lysstyrke-skyder</string>
+    <string name="status_bar_brightness_slider_summary">Justér lysstyrke fra Hurtig-Indstillinger</string>
+    <string name="status_bar_brightness_slider_show_never">Vis aldrig</string>
 </resources>

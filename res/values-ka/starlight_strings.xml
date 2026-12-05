@@ -6,4 +6,11 @@
 <resources>
     <!-- Starlight version -->
     <string name="starlight_version">Starlight-ის ვერსია</string>
+
+    <!-- Brightness slider -->
+    <string name="status_bar_brightness_slider_title">სიკაშკაშის სრიალა</string>
+    <string name="status_bar_brightness_slider_summary">სიკაშკაშის შერჩევა სწრაფი პარამეტრებიდან</string>
+    <string name="status_bar_brightness_slider_show_never">არასდროს გამოჩნდეს</string>
+    <string name="status_bar_brightness_slider_show_expanded">გამოჩნდეს ჩამოშლისას</string>
+    <string name="status_bar_brightness_slider_show_always">ყოველთვის გამოჩნდეს</string>
 </resources>

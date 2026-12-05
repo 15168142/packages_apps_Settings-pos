@@ -6,4 +6,11 @@
 <resources>
     <!-- Starlight version -->
     <string name="starlight_version">‏إصدار Starlight</string>
+
+    <!-- Brightness slider -->
+    <string name="status_bar_brightness_slider_title">مزلاق السطوع</string>
+    <string name="status_bar_brightness_slider_summary">ضبط السطوع من الإعدادات السريعة</string>
+    <string name="status_bar_brightness_slider_show_never">عدم الإظهار أبداً</string>
+    <string name="status_bar_brightness_slider_show_expanded">إظهار عند التوسيع</string>
+    <string name="status_bar_brightness_slider_show_always">الإظهار دائمًا</string>
 </resources>

@@ -6,4 +6,8 @@
 <resources>
     <!-- Starlight version -->
     <string name="starlight_version">Starlight-versjon</string>
+
+    <!-- Brightness slider -->
+    <string name="status_bar_brightness_slider_title">Lysstyrke-dimmer</string>
+    <string name="status_bar_brightness_slider_summary">Juster lysstyrken i fra Hurtiginnstillingene</string>
 </resources>

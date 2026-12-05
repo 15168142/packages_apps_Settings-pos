@@ -6,4 +6,10 @@
 <resources>
     <!-- Starlight version -->
     <string name="starlight_version">Starlight-version</string>
+
+    <!-- Brightness slider -->
+    <string name="status_bar_brightness_slider_title">Ljusstyrkereglage</string>
+    <string name="status_bar_brightness_slider_show_never">Visa aldrig</string>
+    <string name="status_bar_brightness_slider_show_expanded">Visa när utökad</string>
+    <string name="status_bar_brightness_slider_show_always">Visa alltid</string>
 </resources>

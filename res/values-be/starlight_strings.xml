@@ -6,4 +6,8 @@
 <resources>
     <!-- Starlight version -->
     <string name="starlight_version">Версія Starlight</string>
+
+    <!-- Brightness slider -->
+    <string name="status_bar_brightness_slider_summary">Карэкціроўка яркасці ў хуткіх наладах</string>
+    <string name="status_bar_brightness_slider_show_never">Ніколі не паказваць</string>
 </resources>

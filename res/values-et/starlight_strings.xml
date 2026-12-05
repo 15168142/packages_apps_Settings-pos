@@ -6,4 +6,11 @@
 <resources>
     <!-- Starlight version -->
     <string name="starlight_version">Starlight versioon</string>
+
+    <!-- Brightness slider -->
+    <string name="status_bar_brightness_slider_title">Heleduse liugur</string>
+    <string name="status_bar_brightness_slider_summary">Määra heledust kiirseadetest</string>
+    <string name="status_bar_brightness_slider_show_never">Ära kuva kunagi</string>
+    <string name="status_bar_brightness_slider_show_expanded">Kuva laiendamisel</string>
+    <string name="status_bar_brightness_slider_show_always">Kuva alati</string>
 </resources>
