@@ -9,5 +9,5 @@
         android:paddingTop="16dp"
         android:paddingBottom="16dp"
         android:scaleType="centerInside"
-        android:src="@drawable/pixelos168_logo" />
+        android:src="@drawable/starlight_logo" />
 </LinearLayout>

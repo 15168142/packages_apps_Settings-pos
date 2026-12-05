@@ -4,6 +4,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- PixelOS, いろは edition version -->
-    <string name="pixelos_version">PixelOS sürümü</string>
+    <!-- Starlight version -->
+    <string name="starlight_version">Starlight sürümü</string>
 </resources>

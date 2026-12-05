@@ -70,9 +70,9 @@ open class FirmwareVersionScreen : PreferenceScreenMixin, PreferenceSummaryProvi
 
     override fun getPreferenceHierarchy(context: Context, coroutineScope: CoroutineScope) =
         preferenceHierarchy(context) {
-            +TsukuyomiLogoPreference()
+            +StarlightLogoPreference()
             +FirmwareVersionDetailPreference()
-            +TsukuyomiVersionPreference()
+            +StarlightVersionPreference()
             +SecurityPatchLevelPreference()
             +MainlineModuleVersionPreference()
             +BasebandVersionPreference()
