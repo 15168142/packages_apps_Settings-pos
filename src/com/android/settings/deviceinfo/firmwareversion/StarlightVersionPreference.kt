@@ -18,13 +18,13 @@ class StarlightVersionPreference :
     PreferenceSummaryProvider,
     PreferenceBinding {
 
-    private var version: String? = null
+    private var cachedVersion: String? = null
 
     companion object {
-        private const val VERSION_PROPERTY = "ro.custom.version"
-        private const val DEVICE_PROPERTY = "ro.custom.device"
-        private const val BUILD_DATE_PROPERTY = "ro.custom.build.date"
-        private const val VERSION_PREFIX = "PixelOS_"
+        private const val VERSION_PROPERTY = "ro.starlight.version"
+        private const val DEVICE_PROPERTY = "ro.starlight.device"
+        private const val BUILD_DATE_PROPERTY = "ro.starlight.build.date"
+        private const val VERSION_PREFIX = "Starlight-"
     }
 
     override val key: String
@@ -40,8 +40,8 @@ class StarlightVersionPreference :
         get() = false
 
     override fun getSummary(context: Context): CharSequence? =
-        version
-            ?: context.getVersion()?.also { version = it }
+        cachedVersion
+            ?: context.getVersion()?.also { cachedVersion = it }
             ?: context.getString(R.string.device_info_default)
 
     private fun Context.getVersion(): String? {
@@ -54,11 +54,12 @@ class StarlightVersionPreference :
         val suffix = "-" + buildDate
         if (!fullVersion.startsWith(prefix) || !fullVersion.endsWith(suffix)) return null
 
-        val platformVersion =
-            fullVersion.substring(prefix.length, fullVersion.length - suffix.length)
-        if (platformVersion.isEmpty()) return null
+        val version = fullVersion.removePrefix(prefix).removeSuffix(suffix)
+        val platformVersion = version.substringBeforeLast('-', "")
+        val buildType = version.substringAfterLast('-', "")
+        if (platformVersion.isEmpty() || buildType.isEmpty()) return null
 
-        return "$platformVersion | $device | いちか | $buildDate"
+        return "$platformVersion | $device | $buildType | $buildDate"
     }
 
     override fun bind(preference: Preference, metadata: PreferenceMetadata) {
